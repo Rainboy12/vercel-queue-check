@@ -1,0 +1,1 @@
+{"dependencies":{"@workflow/world-vercel":"5.8.0","cbor-x":"^1.6.0","ulid":"^3.0.0"},"description":"Payload generator for the Vercel queue-trigger forgery test. Not part of the deployed app.","name":"queue-check-scripts","private":true,"type":"module","version":"1.0.0"}
