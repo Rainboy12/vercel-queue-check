@@ -36,6 +36,12 @@ with arbitrary input. This app exists to check whether it is reachable.
 Free tier only. No payment method, no secrets, no env vars beyond the
 build-time manifest flag above.
 
+**Build verified locally 2026-11-28 ~17:06 WIB** (`npm install` 223
+packages, `npm run build` clean): routes generated include
+`/.well-known/workflow/v1/flow` and
+`/.well-known/workflow/v1/webhook/[token]`; diagnostics manifest
+confirms workflowId `workflow//./workflows/probe//probe`.
+
 ## Deploy
 
 1. Import this repo into Vercel (account `rainboyairdropvercel1-5860`,
